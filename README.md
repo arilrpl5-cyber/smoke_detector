@@ -20,7 +20,7 @@ Proyek ini adalah smoke detector sederhana yang menggunakan Arduino Nano dan sen
 - Pin GND sensor asap MQ-2 ke pin GND Arduino Nano
 
 ## 🙏 Kredit
-Dibuat oleh **Nazhif**. Terima kasih kepada komunitas Arduino dan Python! 🙌
+Dibuat oleh **Rilz Dev**. Terima kasih kepada komunitas Arduino dan Python! 🙌
 
 ## 🧰 Spesifikasi Hardware
 - Mikrokontroler: Arduino Nano
